@@ -5,8 +5,6 @@ import Link from "next/link";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import {
   Download,
-  Linkedin,
-  Instagram,
   MessageCircle,
   Mail,
   Phone,
@@ -15,6 +13,7 @@ import {
   Briefcase,
   ArrowUpRight,
 } from "lucide-react";
+import { Instagram, Linkedin } from "@/components/icons/brand-icons";
 import { cn } from "@/lib/cn";
 import { useState } from "react";
 import { demoProfile, site } from "@/lib/site";

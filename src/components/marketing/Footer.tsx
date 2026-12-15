@@ -1,4 +1,5 @@
-import { ArrowUp, Linkedin, Instagram } from "lucide-react";
+import { ArrowUp } from "lucide-react";
+import { Instagram, Linkedin } from "@/components/icons/brand-icons";
 import { Logo } from "@/components/ui/Logo";
 import { site } from "@/lib/site";
 
