@@ -7,12 +7,20 @@
  * one-file change.
  */
 
+/**
+ * Address the site is served from. alama.africa is the brand domain but is
+ * not live yet (its name servers do not answer), so canonical URLs, the
+ * sitemap and links default to the live Worker address. Set
+ * NEXT_PUBLIC_SITE_URL=https://alama.africa once that domain serves the site.
+ */
+const liveUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://business-cards.rauell.workers.dev").replace(/\/$/, "");
+
 export const site = {
   name: "Alama",
   subLabel: "Identity",
   legalName: "Alama Identity",
   domain: "alama.africa",
-  url: "https://alama.africa",
+  url: liveUrl,
   tagline: "Don't just hand over a card. Leave a mark.",
   description:
     "Alama is Swahili for mark. We craft hand-finished wooden NFC cards that share your full professional identity, portfolio, and lasting value with a single tap. No app, no typing, no reprints. Made in Nairobi, with over half of revenue funding reforestation in Kenya.",
